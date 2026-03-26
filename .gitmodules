@@ -1,0 +1,3 @@
+[submodule "docs"]
+	path = docs
+	url = git@git.beansmile-dev.com:jianzhong/ai-crm/ai-crm-docs.git
